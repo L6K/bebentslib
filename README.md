@@ -1,4 +1,7 @@
 # このライブラリを使う際は自己責任でお願いします
+
+> 📘 **Python 学習ウィキ** を `docs/` に用意しました。中級者向けに、Python の書き方・概念・機能を「概要」と「なぜ追加されたのか」とともに解説しています。公開手順は [`docs/README.md`](docs/README.md) を参照してください（GitHub Pages 有効化後は `https://l6k.github.io/bebentslib/` で閲覧できます）。
+
 ## 実装済モジュール
 ### 最大公約数 gcd(int a,int b)
 引数に入れた二つの整数a,bの最大公約数を返します。

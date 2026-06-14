@@ -1,0 +1,38 @@
+title: Python 学習ウィキ
+description: Python の書き方・概念・機能を「概要」と「なぜ追加されたのか」とともに解説する学習ノート
+lang: ja
+
+# just-the-docs テーマをリモートテーマとして利用する
+# （GitHub Pages の jekyll-remote-theme プラグインで動作します）
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+# サイト内検索を有効化
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+
+color_scheme: light
+
+# フッターやヘッダーのリンク
+aux_links:
+  "GitHub リポジトリ":
+    - "https://github.com/l6k/bebentslib"
+
+aux_links_new_tab: true
+
+# コードブロックのコピーボタン
+enable_copy_code_button: true
+
+# 末尾に「最終更新」を表示
+last_edit_timestamp: false
+
+# ビルド対象から除外
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
